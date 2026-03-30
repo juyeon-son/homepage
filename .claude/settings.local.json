@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"https://www.google.com/search?q=%EC%86%90%EC%A3%BC%EC%97%B0+%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90+%EA%B5%90%EC%88%98&hl=ko\" -H \"User-Agent: Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\) AppleWebKit/537.36\")",
+      "Bash(curl -s https://www.google.com/search?q=Son+Juyeon+Hanyang+University+professor -H \"User-Agent: Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\) AppleWebKit/537.36\")",
+      "Bash(curl -s \"https://www.google.com/search?q=%EC%86%90%EC%A3%BC%EC%97%B0+%EA%B5%90%EC%88%98+%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90&hl=ko\" -H \"User-Agent: Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\) AppleWebKit/537.36\")",
+      "WebSearch",
+      "WebFetch(domain:humanities.hanyang.ac.kr)",
+      "Bash(npx:*)",
+      "Bash(git commit:*)",
+      "Bash(git add:*)",
+      "Bash(git push:*)",
+      "Bash(gh run:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
